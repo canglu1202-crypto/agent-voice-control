@@ -1,0 +1,14 @@
+{
+  "name": "agent-voice-control",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Streaming Mandarin voice control for Pi Web and MCP clients on Windows",
+  "type": "module",
+  "engines": {"node": ">=22.19"},
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "test:stream": "node test/stream.mjs",
+    "mcp": "node mcp.mjs"
+  },
+  "dependencies": {"sherpa-onnx-node": "2.0.4"}
+}
